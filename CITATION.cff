@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Social shortfall and climate overshoot, 1990-2022"
+authors:
+  - given-names: "Sahil"
+    affiliation: "Johns Hopkins University"
+date-released: "2026-12-21"
+url: "https://sahiljangra12.github.io/planetary-pathways/"
+repository-code: "https://github.com/sahiljangra12/planetary-pathways"
+license: MIT
+type: software
